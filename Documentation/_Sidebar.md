@@ -15,3 +15,5 @@
 [View Tasks](https://github.com/sillsdev/lfweb/wiki/View-Tasks "View Tasks")
 
 [Gather Words](https://github.com/sillsdev/lfweb/wiki/Gather-Words "Gather Words")
+
+[Add Information](https://github.com/sillsdev/lfweb/wiki/Add-Information "Add Information")

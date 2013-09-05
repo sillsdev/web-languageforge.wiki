@@ -61,6 +61,7 @@ The menu bar outlines the tasks that you are allowed to do within a project. The
 	* Change project properties
 	* Add or delete members from the project
 * Bread crumb
-	* The bread crumb is the next tier on the screen It will start with My Projects > <project name> > <menu bar selected> > <task selected>.
+	* The bread crumb is the next tier on the screen It will contain the following information:
+		* My Projects \> <*project name*\> > <*menu bar selected*\> > *<task selected*\>.
 * Project name
 	* The project name will appear under the language forge Icon.
