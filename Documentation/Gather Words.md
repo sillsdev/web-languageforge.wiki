@@ -4,7 +4,9 @@ The “gather words” pull down menu provides an interface to generate new lexi
 * From texts - The from texts task enables you to take a text and use it to automatically generate words that go into the lexicon from that text
 * From semantic domains The from semantic domains task guides you through a list of semantic domains with questions helping you to think of words in various categories
 * From word lists - the from word lists task enables you to take a word list and use it to automatically generate words that go into the lexicon from the word list.
+
 # Browse and Edit
+
 The browse and edit task allows you to create or modify lexical elements (Words, Grammatical Category, Meanings, example sentences, etc). This is done from the edit tab (see Browse and edit one word one meaning below). Conceptually there are three levels of fields:
 
 * Words - A word can have multiple meanings (senses)
