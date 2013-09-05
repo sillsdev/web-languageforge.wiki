@@ -1,1 +1,1 @@
-[https://github.com/sillsdev/lfweb/wiki/Language-Forge-Web-App-Requirements](https://github.com/sillsdev/lfweb/wiki/Language-Forge-Web-App-Requirements "Language Forge Lexical Web app Requirements")
+[Lexical web app](https://github.com/sillsdev/lfweb/wiki/Language-Forge-Web-App-Requirements "Lexical web app requirements")
