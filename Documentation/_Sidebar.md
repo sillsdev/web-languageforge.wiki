@@ -10,6 +10,8 @@
 
 [Requirements Summary](https://github.com/sillsdev/lfweb/wiki/Requirements-Summary "Requirements Summary")
 
+[Web App Core Requirements](https://github.com/sillsdev/lfweb/wiki/Language-Forge-Web-App-Requirements "Language Forge Web App Requirements")
+
 [View Tasks](https://github.com/sillsdev/lfweb/wiki/View-Tasks "View Tasks")
 
 [Gather Words](https://github.com/sillsdev/lfweb/wiki/Gather-Words "Gather Words")
