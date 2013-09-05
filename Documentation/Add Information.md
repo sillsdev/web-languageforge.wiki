@@ -36,7 +36,7 @@ The add meanings task provides the user with a list of words that do not have me
 	* Word navigation - first previous, next and last - Will take you to the first word, previous word, next word and last word relatively
 	* Meanings progress - bottom progress bar with a label “Add information X % Complete” which then also shows the percent complete in the bar itself.
 
-*Add information and Add meanings*
+*Add meanings*
 ![Add meanings](https://raw.github.com/sillsdev/lfweb/master/docs/design/V4/main%20page%20add%20information%20add%20meanings.png)
 
 # Add grammatical usage
