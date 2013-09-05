@@ -1,1 +1,1 @@
-Home page link here
+[https://github.com/sillsdev/lfweb/wiki/Language-Forge-Web-App-Requirements](https://github.com/sillsdev/lfweb/wiki/Language-Forge-Web-App-Requirements "Language Forge Lexical Web app Requirements")
