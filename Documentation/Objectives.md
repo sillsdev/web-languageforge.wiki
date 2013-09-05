@@ -1,8 +1,8 @@
 Determine:
 * Whether substantial community involvement can be achieved and sustained
-** It must be easy for people to be added to a community and/or a project
-** It must be easy to contribute to a project (easy to add entries, add example sentences, etc.
-** It must be easy to invite others to participate
+  * It must be easy for people to be added to a community and/or a project
+  * It must be easy to contribute to a project (easy to add entries, add example sentences, etc.
+  * It must be easy to invite others to participate
 * Whether the community feedback provided is useful to help enlarge the lexical corpus
 ** Are people adding lots of words/senses and are they actually legitimately used by the language community.
 * Whether involvement creates a sense of ownership
