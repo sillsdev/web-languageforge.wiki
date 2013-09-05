@@ -1,9 +1,7 @@
-# View Tasks
-
 If you do not log in you will be able to pull down the menu that is labeled explore and a list of projects will come up. If you select a project you will see one menu button (see screens below) to view the project.
 The default will be the project dashboard (see Project Dashboard no login) and if you select the menu button you will also be able to “browse words”.
 
-## Project Dashboard
+# Project Dashboard
 *View Project Dashboard no login*
 ![project dashboard with no login](https://raw.github.com/sillsdev/lfweb/master/docs/design/V4/main%20page%20dash%20board%20no%20login.png)
 *View Project Dashboard with Login*
@@ -17,7 +15,7 @@ The percentages of tasks that are done (adding words, Part of speech, meanings a
 * Part of speech - % of meanings with a part of speech
 * Meanings - % of words with at least one meaning
 * Examples - % of meanings with examples.
-## Browse Words
+# Browse Words
 The browse words task simply allows you to look at the words and meanings that have been added to the database at this point. It basically takes a snapshot of all words in the lexicon when the browse words button is pressed. (see Browse words no login below)
 It should be noted that rejected fields (words, meanings, examples) should not show up on the Browse words view.
 *Browse Words No Login*

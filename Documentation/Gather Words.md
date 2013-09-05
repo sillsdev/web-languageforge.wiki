@@ -1,11 +1,10 @@
-# Gather Words
 The “gather words” pull down menu provides an interface to generate new lexical content using several different strategies:
 
 * Browse and edit - The browse and edit task allows you to enter words, meanings, and example sentences and to carry on conversations in the context of each of these elements
 * From texts - The from texts task enables you to take a text and use it to automatically generate words that go into the lexicon from that text
 * From semantic domains The from semantic domains task guides you through a list of semantic domains with questions helping you to think of words in various categories
 * From word lists - the from word lists task enables you to take a word list and use it to automatically generate words that go into the lexicon from the word list.
-## Browse and Edit
+# Browse and Edit
 The browse and edit task allows you to create or modify lexical elements (Words, Grammatical Category, Meanings, example sentences, etc). This is done from the edit tab (see Browse and edit one word one meaning below). Conceptually there are three levels of fields:
 
 * Words - A word can have multiple meanings (senses)
@@ -95,7 +94,7 @@ Components of the edit window include the following:
 
 *Edit Panel (comment tab)*
 ![browse and edit comment tab](https://raw.github.com/sillsdev/lfweb/master/docs/design/V4/main%20page%20gather%20words%20browse%20and%20edit%20comment.png)
-## From Texts
+# From Texts
 The gather words from texts task allows you to specify a file or cut and paste a text into the window. The application then adds each word in the text to the list of words already in the lexical web app. (see gather words from texts diagram below) the user can:
 
 * push the “Select file” button to navigate to a file that has the words they want in the dictionary. Once selected, the user
@@ -104,7 +103,7 @@ The gather words from texts task allows you to specify a file or cut and paste a
 
 *Gather Words From Texts*
 ![gather words from texts](https://raw.github.com/sillsdev/lfweb/master/docs/design/V4/main%20page%20gather%20words%20from%20texts.png)
-## From Semantic Domains
+# From Semantic Domains
 The gather words from semantic domains tasks prompts the user generate ideas for words by giving a word category and then asking question about topics within the category. The user can then enter words that fall into that category.
 
 There are two different panes on the page. One that exposes the semantic domains and one that shows recently added words (see Add Semantic Domains below):
@@ -129,7 +128,7 @@ There are two different panes on the page. One that exposes the semantic domains
 
 *Gather words from Semantic Domains*
 ![gather words from semantic domains](https://raw.github.com/sillsdev/lfweb/master/docs/design/V4/main%20page%20gather%20words%20from%20semantic%20domains.png)
-## From Word Lists
+# From Word Lists
 The gather words from word list task allows you to discover words by looking at words in a wordlist and finding equivalent words in the vernacular language. The application then adds each word to the list of words already in the lexical web app. (see gather words from texts diagram below) the user can:
 
 There are two different panes on the page. One that exposes the word list and one that shows recently added words (see pushing add button below):
