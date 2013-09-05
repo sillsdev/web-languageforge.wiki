@@ -1,1 +1,1 @@
-Welcome to the Language Forge Wiki. We will use these pages to interact around the development of the language forge tools. The first tool is the Web app (see dev.languageforge.org).
+Welcome to the Language Forge Wiki. We will use these pages to interact around the development of the language forge tools. The first tool is the Web app (see [Lexical Web app web site](http://dev.languageforge.org "Lexical web app web site")).
