@@ -79,6 +79,7 @@ Components of the web review window (See Review Web Submissions below)  include 
 				* if you have not previously voted down arrow negatively votes.
 
 *Review Process Web Submissions “Web Review Tab”*
+![Process web submissions](https://raw.github.com/sillsdev/lfweb/master/docs/design/V4/main%20page%20review%20process%20web%20submissions.png)
 
 # Process Comments
 We do not currently have a very comprehensive commenting strategy in place for lexicons. As a result we will be exploring strategies for the process of commenting in the Web app.
@@ -147,7 +148,8 @@ Components of the comment review window (See Review Process Comments below)  inc
 						* removes previous vote
 						* if you have not previously voted down arrow negatively votes.
 
-*Review Process Comment “Comment Review Tab”*
+*Process Comment “Comment Review Tab”*
+![Process Comments](https://raw.github.com/sillsdev/lfweb/master/docs/design/V4/main%20page%20review%20process%20comments.png)
 
 # Discuss Domains
 The discuss domains task allows the user to evaluate and comment on the domains that meanings have been put into. In order to do this the user will be given filtered access to web created lexical content. In order to enable support for the approval process the following steps will be taken:
@@ -219,3 +221,4 @@ Components of the discuss domain window include the following:
 					* The column is a list of domains associated with the meaning
 
 *Discuss Domains*
+![Discuss Domains](https://raw.github.com/sillsdev/lfweb/master/docs/design/V4/main%20page%20review%20discuss%20domains.png)
