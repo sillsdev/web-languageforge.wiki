@@ -1,5 +1,10 @@
+# System admin
+* Create or delete any project
+* Edit any projects settings
+
 # Project Coordinator/Facilitator
-* Determining who is allowed to participate in the expansion and/or review of the lexicon and how they are allowed to participate.
+* Create or delete a project
+* Determining who is allowed to participate in the expansion and/or review of the lexicon for their project and how they are allowed to participate.
 * Set up the project (writing systems, tasks, etc.)
 * Making decisions about progress of lexical development. (e.g. ready for wider community review, ready for draft publication, ready for final publication, etc.)
 
