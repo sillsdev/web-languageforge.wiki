@@ -2,7 +2,7 @@
 
 [Terminology](https://github.com/sillsdev/lfweb/wiki/Terminology "Terminology")
 
-[user roles](https://github.com/sillsdev/lfweb/wiki/User-Roles "User Roles")
+[User Roles](https://github.com/sillsdev/lfweb/wiki/User-Roles "User Roles")
 
 [User Engagement](https://github.com/sillsdev/lfweb/wiki/User-Engagement "User Engagement")
 
