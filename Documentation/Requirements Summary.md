@@ -5,6 +5,7 @@ We want this ready for initial review in mid-August and field testing by mid-Sep
 * Request a password reset
 * Creation of a new community (note you become the project coordinator)
 * Creation of a new project. (note you become the project coordinator)
+
 ## Logged in User can (using WeSay as a model)
 * Above +
 * Gather words
@@ -20,11 +21,12 @@ We want this ready for initial review in mid-August and field testing by mid-Sep
 * Comment on Meanings
 * Comment on Grammatical usage
 * Comment on examples 
-* Change Settings
 * Change what fields show
+* Change what fonts show
 
 ## Lexicographer can
 * Above +
+* Add or remove languages
 * Process Web submissions (under review, approved, rejected)
 * Process comments (todo, review, resolved)
 * Respond to comments made by individuals (so all users can see thread)
@@ -37,6 +39,11 @@ We want this ready for initial review in mid-August and field testing by mid-Sep
 * Invite users to be part of a project
 * Import a LIFT database
 * Connect to an existing FieldWorks or WeSay repository
+
+## System Admin
+Above +
+Can delete any project
+
 ## The Lexical Web App will
 * If they do not exist - Create the custom fields to denote 
 	- Web generated content
