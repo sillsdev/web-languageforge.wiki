@@ -82,11 +82,10 @@ Components of the edit window include the following:
 			* Replies each of which includes:
 				* Creation date
 				* First name and last initial of the creator
-				* Votes - how many votes the reply has
 				* The actual reply
 				* New replies can be created by clicking on the reply link at the right of the comment they can provide rationale for a vote or disagreeing with the vote or simply providing information.
 			* New comments can be added by typing the comment into the new comment box and selecting the “post new comment” button
-			* Users can vote on comments or replies in order to indicating their agreement with the comment (one vote per user login). They can also remove their vote.
+			* Users can vote on comments in order to indicating their agreement with the comment (one vote per user login). They can also remove their vote.
 				* up arrow head gives one vote 
 					* if previously voted up then nothing happens
 					* if previously voted down then goes neutral

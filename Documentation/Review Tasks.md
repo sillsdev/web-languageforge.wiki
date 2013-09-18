@@ -66,9 +66,8 @@ Components of the web review window (See Review Web Submissions below)  include 
 			* Replies each of which includes:
 				* Creation date
 				* First name and last initial of the creator
-				* Votes - how many votes the reply has
 				* The actual reply
-				* New replies can be created by clicking on the reply link at the right of the comment they can provide rationale for a vote or disagreeing with the vote or simply providing information.
+				* New replies can be created by clicking on the reply link at the right of the comment they can provide rationale for their reply.
 		* New comments can be added by typing the comment into the new comment box and selecting the “post new comment” button
 		* Users can vote on comments or replies in order to indicating their agreement with the comment (one vote per user login). They can also remove their vote.
 			* up arrow head gives one vote 
@@ -136,9 +135,8 @@ Components of the comment review window (See Review Process Comments below)  inc
 						* Replies each of which includes:
 							* Creation date
 							* First name and last initial of the creator
-							* Votes - how many votes the reply has
 							* The actual reply
-							* New replies can be created by clicking on the reply link at the right of the comment they can provide rationale for a vote or disagreeing with the vote or simply providing information.
+							* New replies can be created by clicking on the reply link at the right of the comment they can provide rationale their reply by simply providing information in the comment.
 				* New comments can be added by typing the comment into the new comment box and selecting the “post new comment” button
 				* Users can vote on comments or replies in order to indicating their agreement with the comment (one vote per user login). They can also remove their vote.
 					* up arrow head gives one vote 
