@@ -3,7 +3,8 @@ In order to deal with web generated content there needs to be a way to vett/appr
 The “Review” pulldown menu provides an interface to review lexical elements using several different strategies:
 
 * Process Web Submission - The process web submissions task enables the higher level users to evaluate and status content that has been generated on the web to determine if it should be added to the core lexicon by approving or rejecting proposed additions to the lexicon.
-* Process Comments - The process comments task enables the user to track and status comments by replying to the comments and then changing the state of the comment to resolve or allow continuing discussion on the comment.
+* Process Comments - The process comments task enables the user to track and status comments by 
+* Replying to the comments and then changing the state of the comment to resolve or allow continuing discussion on the comment.
 * Discuss Domains -  The discuss domains task allows users to discuss the appropriateness of assigning words to various semantic domains
 * Recent progress - the recent progress tasks  enables users to look at recent changes to the database to then review and comment on those changes.
 
@@ -202,9 +203,8 @@ Components of the discuss domain window include the following:
 					* Replies each of which includes:
 						* Creation date
 						* First name and last initial of the creator
-						* Votes - how many votes the reply has
 						* The actual reply
-						* New replies can be created by clicking on the reply link at the right of the comment they can provide rationale for a vote or disagreeing with the vote or simply providing information.
+						* New replies can be created by clicking on the reply link at the right of the comment they can provide rationale for the reply.
 				* New comments can be added by typing the comment into the new comment box and selecting the “post new comment” button
 				* Users can vote on comments or replies in order to indicating their agreement with the comment (one vote per user login). They can also remove their vote.
 					* up arrow head gives one vote 
