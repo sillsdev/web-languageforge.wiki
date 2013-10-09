@@ -21,3 +21,5 @@
 [Review Tasks](https://github.com/sillsdev/lfweb/wiki/Review-Tasks "Review Tasks")
 
 [Settings](https://github.com/sillsdev/lfweb/wiki/Settings "Settings")
+
+[Appendix](https://github.com/sillsdev/lfweb/wiki/Appendix "Appendix")
