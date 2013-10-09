@@ -55,6 +55,7 @@ Components of the edit window include the following:
 
 *Browse and edit example with one word and one meaning*
 ![browse and edit one word one meaning](https://raw.github.com/sillsdev/lfweb/master/docs/design/V4/main%20page%20gather%20words%20browse%20and%20edit.png)
+
 * Edit panel (comment tab)
 	* Word level section
 		* “Word summary” (same as edit tab above) - The word summary provides a summary of the word and its senses. This includes the word and the meanings. Each meaning will be numbered and have the grammatical category associated with it. The summary can also be condensed or expanded by pressing the expand/contract button the the right of the summary.
@@ -69,8 +70,8 @@ Components of the edit window include the following:
 	* Field level section - This section contains a list of fields with their associated comments. Each comment grouping will include the following (in order)
 		* Field - 
 			* Language ID - each field will start with its language identifier in blue
-			* Field description - The language id will be followed by a field description that starts with the field label followed by a dash and then the actual field value
-			* expand/condense button - the user can show or hide all comments by pressing the expand/compress button at the right of the field description
+			* Field description - The language id will be followed by a field description that starts with the field label followed by a dash and then the actual field value (see appendix)
+			* expand/condense button - the user can show or hide all comments by pressing the expand/compress button at the right of the field description  
 		* Comment section
 			* a list of comments for that field each of which includes:
 			* Creation date

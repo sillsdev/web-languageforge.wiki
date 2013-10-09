@@ -8,6 +8,8 @@ The “Review” pulldown menu provides an interface to review lexical elements 
 * Discuss Domains -  The discuss domains task allows users to discuss the appropriateness of assigning words to various semantic domains
 * Recent progress - the recent progress tasks  enables users to look at recent changes to the database to then review and comment on those changes.
 
+> Some questions relative to this task include the following: Should we allow comments to be assigned to a person (Like ParaTExt) so that there is a default person assigned to look at a comment or a web submission and then as someone goes through the process of processing comments or accepting web submissions they could ask someone on the project to review a comment or web submission to vet it or resolve it.
+
 # Process Web Submissions
 The process Web Submissions task allows the user to evaluate and then change the state of all of the content generated from the web. In order to do this the user will be given filtered access to web created lexical content. The web generated content  In order to enable support for the approval process the following steps will be taken:
 
