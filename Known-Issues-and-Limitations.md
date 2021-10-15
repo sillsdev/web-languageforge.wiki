@@ -10,7 +10,7 @@ As with any piece of software, Language Forge has some known issues and limitati
 ### Other
 * An internet connection is required to use Language Forge [Anticipated]
 * Sign-in with Google does not work in the Language Forge app from the Play Store [Anticipated]
-    * Workaround: Install the app from the browser instead. [Here are instructions](https://mobilesyrup.com/2020/05/24/how-install-progressive-web-app-pwa-android-ios-pc-mac/) (external site)
+    * Workaround: Install Language Forge as a Progressive Web App from the browser instead. [Here are instructions](https://mobilesyrup.com/2020/05/24/how-install-progressive-web-app-pwa-android-ios-pc-mac/) (external site)
 
 ## Other Resources
 [Click here to see the Release Notes](https://github.com/sillsdev/web-languageforge/releases) and learn how we have been improving Language Forge for you. 
