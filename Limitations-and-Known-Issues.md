@@ -1,6 +1,6 @@
 ### Send/Receive Known Issues
+* Some types of FLEx custom lists will cause a project to go in hold in Language Forge
 
 ### Unimplemented Lexical Features
 * Lexical Relations
 * Allomorphs
-* Some types of custom lists
