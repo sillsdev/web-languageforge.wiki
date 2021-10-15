@@ -4,3 +4,6 @@
 ### Unimplemented Lexical Features
 * Lexical Relations
 * Allomorphs
+
+## Other Resources
+[Click here to see the Release Notes](https://github.com/sillsdev/web-languageforge/releases) and learn how we have been improving Language Forge for you. 
