@@ -1,5 +1,5 @@
-# Send/Receive Known Issues
+### Send/Receive Known Issues
 
-# Unimplemented Lexical Features
+### Unimplemented Lexical Features
 * Lexical Relations
 * Allomorphs
