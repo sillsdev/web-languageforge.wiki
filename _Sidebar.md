@@ -1,1 +1,0 @@
-[Lexical web app Requirements](https://github.com/sillsdev/lfweb/wiki/Language-Forge-Web-App-Requirements "Lexical web app requirements")
