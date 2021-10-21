@@ -5,10 +5,13 @@ As with any piece of software, Language Forge has some known issues and limitati
 
 ### Unimplemented Lexical Features
 * Lexical Relations [Anticipated]
+    * Workaround: view and edit lexical relations in FLEx. This information will be saved in your project, even though it is not yet visible in Language Forge.
 * Allomorphs [Considered]
+    * Workaround: view and edit allomorphs in FLEx. This information will be saved in your project, even though it is not yet visible in Language Forge.
 
 ### Other
 * An internet connection is required to use Language Forge [Anticipated]
+    * Workaround: use FLEx to export your data for offline reference. Possibly to a PDF, or an app made with the Dictionary App Builder. 
 * Sign-in with Google does not work in the Language Forge app from the Play Store [Anticipated]
     * Workaround: Install Language Forge as a Progressive Web App from the browser instead. [Here are instructions](https://mobilesyrup.com/2020/05/24/how-install-progressive-web-app-pwa-android-ios-pc-mac/) (external site)
 
