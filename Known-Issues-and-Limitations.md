@@ -3,6 +3,10 @@ As with any piece of software, Language Forge has some known issues and limitati
 ### Send/Receive 
 * Some types of FLEx custom lists will cause a project to go on hold in Language Forge [Anticipated]
 
+<!-- ### Team Editing --> 
+
+<!-- * Indicate under what circumstances data will get clobbered  --> 
+
 ### Unimplemented Lexical Features
 * Lexical Relations [Anticipated]
     * Workaround: view and edit lexical relations in FLEx. This information will be saved in your project, even though it is not yet visible in Language Forge.
@@ -17,3 +21,7 @@ As with any piece of software, Language Forge has some known issues and limitati
 
 ## Other Resources
 [Click here to see the Release Notes](https://github.com/sillsdev/web-languageforge/releases) and learn how we have been improving Language Forge for you. 
+
+
+
+
