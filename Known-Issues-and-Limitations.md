@@ -1,7 +1,7 @@
 As with any piece of software, Language Forge has some known issues and limitations. We work hard to improve functionality and usability, but are unable to immediately address all known issues and limitations. For your reference, here are the known issues and limitations. Known issues and limitations may be addressed in the future. Each item below is labeled as **anticipated** to be addressed, or **considered** for being addressed. 
 
 ### Send/Receive 
-* Some types of FLEx custom lists will cause a project to go on hold in Language Forge [Anticipated]
+* Some types of FLEx custom lists will cause a project to go on hold in Language Forge. (See issue #976 for more information.) [Anticipated]
 
 <!-- ### Team Editing --> 
 
