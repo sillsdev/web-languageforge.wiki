@@ -7,19 +7,50 @@ As with any piece of software, Language Forge has some known issues and limitati
 
 <!-- * Indicate under what circumstances data will get clobbered  --> 
 
-### FLEx Fields and Features not Available in LF
-For all of the following, the easiest Workaround will likely be to view and edit them in FLEx. This information will be saved in your project, even though it is not presently visible in Language Forge.
-* Main Entry
+### FLEx Fields and Features Not Presently Available in LF
+For all of the following, the easiest workaround will likely be to view and edit them in FLEx. This information will be saved in your project, even though it is not presently visible in Language Forge. If a header is in _italics_, it means that only the named fields in its section are unavailable. If it is not italicized, the entire section is unavailable. 
+
+* _Main Entry_
+    * Is Abstract Form
     * Morph Type
+    * Environments
+    * Stem Name
+    * Dialect Labels (Entry)
     * Complex forms
     * Components
-    * Source Form (Called "Etymology" in LF): Only the vernacular field is supported- not the analysis fields. 
-* Senses
+    * Variant of
+    * Publish Pronunciation In
+    * _Etymology_
+        * Preceding Annotation 
+        * Source Language
+        * Source Form (Called "Etymology" in LF): Only the vernacular field is supported- not the analysis fields.
+        * Bibliographic Source
+        * Etymology Note
+    * Cross References
+    * Import Residue
+    * Date Created (LF records this but does not display it)
+    * Date modified (LF records this but does not display it)
+* _Senses_
+    * Reversal Entries
+    * Dialect Labels (sense)
+    * Complex Forms
+    * Referenced Complex Forms
+    * Subentries
+    * Variants of Sense
+    * _Example sentence _
+        * Translation Type
+        * Reference
+        * Publish Example In
     * Lexical Relations [Anticipated]
-    * Image's file path at the time of its upload (Although LF will still document the file path of images it uploads.)
-    * Publish Picture In
+    * _Picture_
+        * Image's file path at the time of its upload (Although LF will still document the file path of images it uploads.)
+        * Publish Picture In
 * Variants [Considered]
 * Allomorphs [Considered]
+* _Grammatical Info. Details_
+    * Inflection Class
+    * Inflection Features
+    * Exception "Features"
 * Publication Settings [Considered]
 
 ### Other
