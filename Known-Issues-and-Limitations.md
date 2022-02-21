@@ -1,8 +1,5 @@
 As with any piece of software, Language Forge has some known issues and limitations. We work hard to improve functionality and usability, but are unable to immediately address all known issues and limitations. For your reference, here are the known issues and limitations. Known issues and limitations may be addressed in the future. Some of the items below are labeled as **anticipated** to be addressed, or **considered** for being addressed. 
 
-### Send/Receive 
-* Some types of FLEx custom lists will cause a project to go on hold in Language Forge. (See [Issue 976](https://github.com/sillsdev/web-languageforge/issues/976) for more information.) [Anticipated]
-
 <!-- ### Team Editing --> 
 
 <!-- * Indicate under what circumstances data will get clobbered  --> 
@@ -16,7 +13,7 @@ For all of the following, the easiest workaround will likely be to view and edit
     * Environments
     * Stem Name
     * Dialect Labels (Entry)
-    * Complex forms
+    * Complex Forms
     * Components
     * Variant of
     * Publish Pronunciation In
@@ -29,7 +26,7 @@ For all of the following, the easiest workaround will likely be to view and edit
     * Cross References
     * Import Residue
     * Date Created (LF records this but does not display it)
-    * Date modified (LF records this but does not display it)
+    * Date Modified (LF records this but does not display it)
 * _Senses_
     * Reversal Entries
     * Dialect Labels (sense)
@@ -37,13 +34,13 @@ For all of the following, the easiest workaround will likely be to view and edit
     * Referenced Complex Forms
     * Subentries
     * Variants of Sense
-    * _Example sentence _
+    * _Example Sentence_
         * Translation Type
         * Reference
         * Publish Example In
     * Lexical Relations [Anticipated]
     * _Picture_
-        * Image's file path at the time of its upload (Although LF will still document the file path of images it uploads.)
+        * Image's file path at the time of its upload (LF documents this but does not display it.)
         * Publish Picture In
 * Variants [Considered]
 * Allomorphs [Considered]
@@ -52,6 +49,9 @@ For all of the following, the easiest workaround will likely be to view and edit
     * Inflection Features
     * Exception "Features"
 * Publication Settings [Considered]
+
+### Send/Receive 
+* Some types of FLEx custom lists will cause a project to go on hold in Language Forge. (See [Issue 976](https://github.com/sillsdev/web-languageforge/issues/976) for more information.) [Anticipated]
 
 ### Other
 * An internet connection is required to use Language Forge [Anticipated]
