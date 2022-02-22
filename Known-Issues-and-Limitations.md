@@ -50,7 +50,13 @@ For all of the following, the easiest workaround will likely be to view and edit
     * Exception "Features"
 * Publication Settings [Considered]
 
-For even more information on unsynced features, you can look at [this list](https://github.com/sillsdev/LfMerge/blob/6b599107a7e29cec4ac51ab1ea2a871552594518/src/LfMerge.Core/DataConverters/ConvertLcmToMongoLexicon.cs#L319) in a commented section of the LfMerge codebase (Also, the list immediately below it.)
+For even more information on unsynced features, you can look at [this list](https://github.com/sillsdev/LfMerge/blob/6b599107a7e29cec4ac51ab1ea2a871552594518/src/LfMerge.Core/DataConverters/ConvertLcmToMongoLexicon.cs#L319) and [this list](https://github.com/sillsdev/LfMerge/blob/6b599107a7e29cec4ac51ab1ea2a871552594518/src/LfMerge.Core/DataConverters/ConvertLcmToMongoLexicon.cs#L448) in a commented section of the LfMerge codebase (Also, the lists immediately below them.)
+
+
+<!-- 
+example sentences https://github.com/sillsdev/LfMerge/blob/6b599107a7e29cec4ac51ab1ea2a871552594518/src/LfMerge.Core/DataConverters/ConvertLcmToMongoLexicon.cs#L532
+pictures https://github.com/sillsdev/LfMerge/blob/6b599107a7e29cec4ac51ab1ea2a871552594518/src/LfMerge.Core/DataConverters/ConvertLcmToMongoLexicon.cs#L567
+ --> 
 
 ### Send/Receive 
 * Some types of FLEx custom lists will cause a project to go on hold in Language Forge. (See [Issue 976](https://github.com/sillsdev/web-languageforge/issues/976) for more information.) [Anticipated]
