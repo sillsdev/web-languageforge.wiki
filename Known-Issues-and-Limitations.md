@@ -42,6 +42,7 @@ For all of the following, the easiest workaround will likely be to view and edit
     * _Picture_
         * Image's file path at the time of its upload (LF documents this but does not display it.)
         * Publish Picture In
+        * If sending and receiving, only images under 1MB can be used. 
 * Variants [Considered]
 * Allomorphs [Considered]
 * _Grammatical Info. Details_
@@ -63,7 +64,8 @@ pictures https://github.com/sillsdev/LfMerge/blob/6b599107a7e29cec4ac51ab1ea2a87
 
 ### Other
 * An internet connection is required to use Language Forge [Anticipated]
-    * Workaround: use FLEx to export your data for offline reference. Possibly to a PDF, or an app made with the Dictionary App Builder. 
+    * Workaround: use FLEx to export your data for offline reference. Possibly to a PDF, or an app made with the Dictionary 
+* App Builder. 
 * Sign-in with Google does not work in the Language Forge app from the Play Store [Anticipated]
     * Workaround: Install Language Forge as a Progressive Web App from the browser instead. [Here are instructions](https://mobilesyrup.com/2020/05/24/how-install-progressive-web-app-pwa-android-ios-pc-mac/) (external site)
 
