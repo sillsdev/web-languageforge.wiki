@@ -64,10 +64,12 @@ pictures https://github.com/sillsdev/LfMerge/blob/6b599107a7e29cec4ac51ab1ea2a87
 
 ### Other
 * An internet connection is required to use Language Forge [Anticipated]
-    * Workaround: use FLEx to export your data for offline reference. Possibly to a PDF, or an app made with the Dictionary 
-* App Builder. 
+    * Workaround: use FLEx to export your data for offline reference. Possibly to a PDF, or an app made with the Dictionary App Builder. 
 * Sign-in with Google does not work in the Language Forge app from the Play Store [Anticipated]
     * Workaround: Install Language Forge as a Progressive Web App from the browser instead. [Here are instructions](https://mobilesyrup.com/2020/05/24/how-install-progressive-web-app-pwa-android-ios-pc-mac/) (external site)
+* Language Forge does not support creating, editing, or removing custom fields at this time
+    * Workaround: These changes must be made in FLEx, and in synchronization with Language Forge. [Follow these instructions](https://github.com/sillsdev/web-languageforge/wiki/Creating,-editing,-or-removing-custom-fields.)
+
 
 ## Other Resources
 [Click here to see the Release Notes](https://github.com/sillsdev/web-languageforge/releases) and learn how we have been improving Language Forge for you. 
