@@ -61,6 +61,7 @@ pictures https://github.com/sillsdev/LfMerge/blob/6b599107a7e29cec4ac51ab1ea2a87
 
 ### Send/Receive 
 * Some types of FLEx custom lists will cause a project to go on hold in Language Forge. (See [Issue 976](https://github.com/sillsdev/web-languageforge/issues/976) for more information.) [Anticipated]
+* Writing Systems are imported into Language Forge only on the initial Send/Receive of the project.  Further changes made to writing systems in either FLEx or Language Forge do not propagate via Send/Receive. 
 
 ### Other
 * An internet connection is required to use Language Forge [Anticipated]
