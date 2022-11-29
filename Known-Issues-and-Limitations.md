@@ -1,5 +1,9 @@
 As with any piece of software, Language Forge has some known issues and limitations. We work hard to improve functionality and usability, but are unable to immediately address all known issues and limitations. For your reference, here are the known issues and limitations. Known issues and limitations may be addressed in the future. Some of the items below are labeled as **anticipated** to be addressed, or **considered** for being addressed.
 
+### Compatibility
+
+Only projects built on FLEx 9.0 or higher with synchronize.
+
 ### Team Editing
 
 When a team is simultaneously editing a dictionary on Language Forge, **users are discouraged from working on the same entry at the same time**.  If they do, careful editing is required to avoid losing work or overwriting the other person's edits.  Within an entry, two users can theoretically edit different fields within the same entry and not lose work, however this applies only to text fields.  Because of limitations in the underlying technology, edits to list fields may be overwritten if users are simultaneously editing the same entry.  The only conflict resolution / merge algorithm is "last one in wins".  Updates are propagated to all connected users within 1 minute, usually less.  If two users edit the same field at the same time, only one person's data will survive the edit.
