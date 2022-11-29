@@ -1,8 +1,10 @@
 As with any piece of software, Language Forge has some known issues and limitations. We work hard to improve functionality and usability, but are unable to immediately address all known issues and limitations. For your reference, here are the known issues and limitations. Known issues and limitations may be addressed in the future. Some of the items below are labeled as **anticipated** to be addressed, or **considered** for being addressed.
 
-### Compatibility
+***
 
-Only projects built on FLEx 9.0 or higher with synchronize.
+**Only projects built on FLEx 9.0 or higher will synchronize.**
+
+***
 
 ### Team Editing
 
@@ -78,7 +80,3 @@ pictures https://github.com/sillsdev/LfMerge/blob/6b599107a7e29cec4ac51ab1ea2a87
 
 ## Other Resources
 [Click here to see the Release Notes](https://github.com/sillsdev/web-languageforge/releases) and learn how we have been improving Language Forge for you. 
-
-
-
-
