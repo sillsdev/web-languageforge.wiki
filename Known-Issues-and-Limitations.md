@@ -1,11 +1,5 @@
 As with any piece of software, Language Forge has some known issues and limitations. We work hard to improve functionality and usability, but are unable to immediately address all known issues and limitations. For your reference, here are the known issues and limitations. Known issues and limitations may be addressed in the future. Some of the items below are labeled as **anticipated** to be addressed, or **considered** for being addressed.
 
-***
-
-**Only projects built on FLEx 9.0 or higher will synchronize.**
-
-***
-
 ### Team Editing
 
 When a team is simultaneously editing a dictionary on Language Forge, **users are discouraged from working on the same entry at the same time**.  If they do, careful editing is required to avoid losing work or overwriting the other person's edits.  Within an entry, two users can theoretically edit different fields within the same entry and not lose work, however this applies only to text fields.  Because of limitations in the underlying technology, edits to list fields may be overwritten if users are simultaneously editing the same entry.  The only conflict resolution / merge algorithm is "last one in wins".  Updates are propagated to all connected users within 1 minute, usually less.  If two users edit the same field at the same time, only one person's data will survive the edit.
@@ -66,6 +60,7 @@ pictures https://github.com/sillsdev/LfMerge/blob/6b599107a7e29cec4ac51ab1ea2a87
  --> 
 
 ### Send/Receive 
+* **Only projects built on FLEx 9.0 or higher will synchronize.**
 * Some types of FLEx custom lists will cause a project to go on hold in Language Forge. (See [Issue 976](https://github.com/sillsdev/web-languageforge/issues/976) for more information.) [Anticipated]
 * Writing Systems are imported into Language Forge only on the initial Send/Receive of the project.  Further changes made to writing systems in either FLEx or Language Forge do not propagate via Send/Receive. 
 
@@ -74,8 +69,8 @@ pictures https://github.com/sillsdev/LfMerge/blob/6b599107a7e29cec4ac51ab1ea2a87
     * Workaround: use FLEx to export your data for offline reference. Possibly to a PDF, or an app made with the Dictionary App Builder. 
 * Sign-in with Google does not work in the Language Forge app from the Play Store [Anticipated]
     * Workaround: Install Language Forge as a Progressive Web App from the browser instead. [Here are instructions](https://mobilesyrup.com/2020/05/24/how-install-progressive-web-app-pwa-android-ios-pc-mac/) (external site)
-* Language Forge does not support creating, editing, or removing custom fields at this time
-    * Workaround: These changes must be made in FLEx, and in synchronization with Language Forge. [Follow these instructions](https://github.com/sillsdev/web-languageforge/wiki/Creating,-editing,-or-removing-custom-fields.)
+* Language Forge does not support creating, editing, or removing custom fields at this time. Editing input and writing systems can now also only be done in FLEx.
+    * Workaround: These changes must be made in FLEx, and in synchronization with Language Forge. [Follow these instructions](https://github.com/sillsdev/web-languageforge/wiki/Creating,-configuring,-or-removing-custom-fields)
 
 
 ## Other Resources
