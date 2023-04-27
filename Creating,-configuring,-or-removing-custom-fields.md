@@ -9,5 +9,8 @@ Follow these instructions:
 4. Everyone on the team does another Send/Receive (including an administrator on Language Forge) so that they receive the field change.
 5. Resume working normally.
 
-The above protocol also applies to configuring custom field properties, or removing custom fields. 
+The above protocol also applies to:
+* configuring custom field properties
+* removing custom fields
+* Editing input and writing systems
  
