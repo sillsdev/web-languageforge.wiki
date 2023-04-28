@@ -31,6 +31,7 @@ For all of the following, the easiest workaround will likely be to view and edit
     * Reversal Entries
     * Dialect Labels (sense)
     * Complex Forms
+    * Import Residue
     * Referenced Complex Forms
     * Subentries
     * Variants of Sense
