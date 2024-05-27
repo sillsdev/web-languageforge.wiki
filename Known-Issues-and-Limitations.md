@@ -70,8 +70,10 @@ pictures https://github.com/sillsdev/LfMerge/blob/6b599107a7e29cec4ac51ab1ea2a87
     * Workaround: use FLEx to export your data for offline reference. Possibly to a PDF, or an app made with the Dictionary App Builder. 
 * Sign-in with Google does not work in the Language Forge app from the Play Store [Anticipated]
     * Workaround: Install Language Forge as a Progressive Web App from the browser instead. [Here are instructions](https://mobilesyrup.com/2020/05/24/how-install-progressive-web-app-pwa-android-ios-pc-mac/) (external site)
-* Language Forge does not support creating, editing, or removing custom fields at this time. Editing input and writing systems can now also only be done in FLEx.
+* Language Forge does not support creating, editing, or removing custom fields at this time. Editing input and writing systems can now only be done in FLEx.
     * Workaround: These changes must be made in FLEx, and in synchronization with Language Forge. [Follow these instructions](https://github.com/sillsdev/web-languageforge/wiki/Creating,-configuring,-or-removing-custom-fields)
+* Apparently missing entries: Rarely, it appears that entries are missing from the project. 
+    * Workaround: On the same device (and browser) in which you are having the issue, click on Settings > Configuration > Advanced Configuration > Reset Browser Storage. Then, in the very top right, click "My Projects" and select the project that had the missing entries. You should now be able to see the missing entries. 
 
 
 ## Other Resources
