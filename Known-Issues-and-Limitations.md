@@ -73,7 +73,7 @@ pictures https://github.com/sillsdev/LfMerge/blob/6b599107a7e29cec4ac51ab1ea2a87
 * Language Forge does not support creating, editing, or removing custom fields at this time. Editing input and writing systems can now only be done in FLEx.
     * Workaround: These changes must be made in FLEx, and in synchronization with Language Forge. [Follow these instructions](https://github.com/sillsdev/web-languageforge/wiki/Creating,-configuring,-or-removing-custom-fields)
 * Apparently missing entries: Rarely, it appears that entries are missing from the project. 
-    * Workaround: On the same device (and browser) in which you are having the issue, click on Settings > Configuration > Advanced Configuration > Reset Browser Storage. Then, in the very top right, click "My Projects" and select the project that had the missing entries. You should now be able to see the missing entries. 
+    * Workaround: On the same device (and browser) in which you are having the issue, click on Settings > Configuration > Advanced Configuration > Reset Browser Storage. Language Forge will then reload all of the entries to your device from the database. You should now be able to see the missing entries. 
 
 
 ## Other Resources
