@@ -69,6 +69,10 @@ pictures https://github.com/sillsdev/LfMerge/blob/6b599107a7e29cec4ac51ab1ea2a87
 * Some types of FLEx custom lists will cause a project to go on hold in Language Forge. (See [Issue 976](https://github.com/sillsdev/web-languageforge/issues/976) for more information.) [Anticipated]
 * Writing Systems are imported into Language Forge only on the initial Send/Receive of the project.  Further changes made to writing systems in either FLEx or Language Forge do not propagate via Send/Receive. 
 
+### Apple iOS
+While Language Forge runs on Apple devices, it is the least tested of the platforms in use and therefore may have additional bugs we are not aware of.
+* Playback of audio recordings on iOS is broken.  [We are investigating the issue here](https://github.com/sillsdev/web-languageforge/issues/1791).
+
 ### Other
 * A stable internet connection is required to use Language Forge [Anticipated]
     * Workaround: use FLEx to export your data for offline reference. Possibly to a PDF, or an app made with the Dictionary App Builder. 
